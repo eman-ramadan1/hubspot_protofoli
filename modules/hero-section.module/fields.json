@@ -1,0 +1,77 @@
+[ {
+  "id" : "13876e7c-1853-ae24-3112-6ab15c9aeaf8",
+  "name" : "hero_name",
+  "label" : "hero_name",
+  "required" : true,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Eman Ramadan"
+}, {
+  "id" : "593aa22b-dec2-6c32-1113-3033ee8228c4",
+  "name" : "hero_role",
+  "label" : "hero_role",
+  "required" : true,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "FCAI student | Flutter Developer"
+}, {
+  "id" : "76155ec3-9451-144f-60d6-939ad850967e",
+  "name" : "hero_description",
+  "label" : "hero_description",
+  "required" : true,
+  "locked" : false,
+  "type" : "richtext",
+  "display_width" : null,
+  "default" : "<p>About Me&nbsp;</p>\n<p><span>A passionate flutter developer with a keen eye for detail and a commitment to crafting intuitive, visually stunning, and high-performance app experiences. Always eager to learn new technologies and solve complex problems.</span></p>"
+}, {
+  "id" : "f47ae05f-77f8-2408-a8de-4bdfd96bca93",
+  "name" : "profile_image",
+  "label" : "profile_image",
+  "required" : false,
+  "locked" : false,
+  "responsive" : true,
+  "resizable" : true,
+  "show_loading" : false,
+  "type" : "image",
+  "display_width" : null,
+  "default" : {
+    "src" : "https://147408807.fs1.hubspotusercontent-eu1.net/hubfs/147408807/profile.jpg",
+    "alt" : "profile",
+    "width" : 720,
+    "height" : 576,
+    "max_width" : 720,
+    "max_height" : 576
+  }
+}, {
+  "id" : "94017485-c78d-2180-bfd6-04dd51c79a68",
+  "name" : "github_url",
+  "label" : "github_url",
+  "required" : false,
+  "locked" : false,
+  "supported_types" : [ "EXTERNAL", "FILE", "CONTENT", "BLOG", "CALL_TO_ACTION", "PAYMENT", "EMAIL_ADDRESS", "PHONE_NUMBER", "WHATSAPP_NUMBER" ],
+  "type" : "url",
+  "display_width" : null,
+  "default" : {
+    "content_id" : null,
+    "href" : "https://github.com/eman-ramadan1",
+    "type" : "EXTERNAL"
+  }
+}, {
+  "id" : "4d722ffc-355b-6d2f-ded1-77330d3eb24c",
+  "name" : "linkedin_url",
+  "label" : "linkedin_url",
+  "required" : false,
+  "locked" : false,
+  "supported_types" : [ "EXTERNAL", "FILE", "CONTENT", "BLOG", "CALL_TO_ACTION", "PAYMENT", "EMAIL_ADDRESS", "PHONE_NUMBER", "WHATSAPP_NUMBER" ],
+  "type" : "url",
+  "display_width" : null,
+  "default" : {
+    "content_id" : null,
+    "href" : "https://www.linkedin.com/in/eman-ramadan-abdelzaher-owais/",
+    "type" : "EXTERNAL"
+  }
+} ]

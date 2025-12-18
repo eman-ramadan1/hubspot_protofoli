@@ -1,0 +1,45 @@
+<!--
+  templateType: "page"
+  isAvailableForNewContent: true
+-->
+<!DOCTYPE html>
+<html lang="{{ html_lang }}" {{ html_lang_dir }}>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if content.html_title %}{{ content.html_title }}{% else %}{{ page_meta.html_title }}{% endif %}</title>
+   
+  {% if brand_settings.favicon.src %}
+<link rel="shortcut icon" href="{{ brand_settings.favicon.src }}" />
+{% endif %}
+
+    
+    <meta name="description" content="{{ page_meta.meta_description }}">
+    
+    {{ require_css(get_asset_url("../../css/main.css")) }}
+    {{ standard_header_includes }}
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <a href="#hero">Portfolio</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                  {{ standard_footer_includes }}
+</body>
+</html>
+
+              
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>

@@ -1,0 +1,62 @@
+[ {
+  "id" : "44b02c2a-4f55-87f5-2c5a-8bb183e3bfdd",
+  "name" : "section_title",
+  "label" : "section_title",
+  "required" : true,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "My Skills"
+}, {
+  "id" : "06159bfa-0829-1ba3-54e5-cf1954ac2ddd",
+  "name" : "section_subtitle",
+  "label" : "section_subtitle",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Technologies and tools I work with"
+}, {
+  "id" : "61b743e3-4f6f-eb77-7f60-d9965ad52589",
+  "name" : "skills",
+  "label" : "skills",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : null,
+    "default" : null
+  },
+  "children" : [ {
+    "id" : "2e7974d3-2bf3-e43b-d729-e6cbacf12907",
+    "name" : "skill_name",
+    "label" : "skill_name",
+    "required" : false,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null
+  }, {
+    "id" : "7d3c4803-e2ec-7f37-6ab3-03366192a063",
+    "name" : "skill_level",
+    "label" : "skill_level",
+    "required" : true,
+    "locked" : false,
+    "display" : "text",
+    "min" : 0,
+    "max" : 100,
+    "step" : 5,
+    "type" : "number",
+    "display_width" : null,
+    "default" : 10
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ ]
+} ]

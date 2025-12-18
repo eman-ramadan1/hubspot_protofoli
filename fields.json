@@ -1,0 +1,52 @@
+[
+  {
+    "id": "primary_color",
+    "label": "Primary Color",
+    "name": "primary_color",
+    "type": "color",
+    "default": {
+      "color": "#3b82f6",
+      "opacity": 100
+    }
+  },
+  {
+    "id": "secondary_color",
+    "label": "Secondary Color",
+    "name": "secondary_color",
+    "type": "color",
+    "default": {
+      "color": "#1e293b",
+      "opacity": 100
+    }
+  },
+  {
+    "id": "background_dark",
+    "label": "Dark Background",
+    "name": "background_dark",
+    "type": "color",
+    "default": {
+      "color": "#0f172a",
+      "opacity": 100
+    }
+  },
+  {
+    "id": "text_light",
+    "label": "Light Text Color",
+    "name": "text_light",
+    "type": "color",
+    "default": {
+      "color": "#e2e8f0",
+      "opacity": 100
+    }
+  },
+  {
+    "id": "accent_color",
+    "label": "Accent Color",
+    "name": "accent_color",
+    "type": "color",
+    "default": {
+      "color": "#10b981",
+      "opacity": 100
+    }
+  }
+] 

@@ -1,0 +1,29 @@
+<section class="projects-section" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <h2>{{ module.section_title }}</h2>
+      <p>{{ module.section_subtitle }}</p>
+    </div>
+    
+    <div class="projects-grid">
+      {% for project in module.projects %}
+      <div class="project-card">
+        <div class="project-image">
+          {% if project.project_image.src %}
+          <img src="{{ project.project_image.src }}" alt="{{ project.project_image.alt }}">
+          {% endif %}
+        </div>
+        <div class="project-content">
+          <h3>{{ project.project_title }}</h3>
+          <p>{{ project.project_description }}</p>
+          {% if project.project_link %}
+          <a href="{{ project.project_link }}" class="project-link" target="_blank" rel="noopener">
+            View Project →
+          </a>
+          {% endif %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,65 @@
+[ {
+  "id" : "df74adfc-69ce-7a28-b5b2-83761cafb3d7",
+  "name" : "section_title",
+  "label" : "section_title",
+  "required" : true,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Get In Touch"
+}, {
+  "id" : "2602bbe7-e60f-c4ae-93f5-c3a12c2fc076",
+  "name" : "section_subtitle",
+  "label" : "section_subtitle",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Let's discuss your next project"
+}, {
+  "id" : "14aeafc5-b90f-10af-d45d-4b000570e17a",
+  "name" : "email",
+  "label" : "email",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "emanramadan9097@gmail.com"
+}, {
+  "id" : "9b82b42d-bf43-85ef-10ad-6baf83c94abe",
+  "name" : "phone",
+  "label" : "phone",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "01140575470"
+}, {
+  "id" : "4d2a05f7-9c02-24c5-4aba-b57e7b14ddda",
+  "name" : "location",
+  "label" : "location",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Egypt"
+}, {
+  "id" : "148387c6-bc9f-82c4-7c17-6b4ba2702fce",
+  "name" : "form_id",
+  "label" : "form_id",
+  "help_text" : "Select a HubSpot form to embed",
+  "required" : false,
+  "locked" : false,
+  "embed_versions" : [ "v2", "v4" ],
+  "type" : "form",
+  "display_width" : null,
+  "default" : {
+    "response_type" : "inline",
+    "message" : "Thanks for submitting the form."
+  }
+} ]

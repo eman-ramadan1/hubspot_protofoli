@@ -1,0 +1,80 @@
+[ {
+  "id" : "ec6ad92d-df20-d2f0-eb69-d096cb2b628f",
+  "name" : "section_title",
+  "label" : "section_title",
+  "required" : true,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "My Projects"
+}, {
+  "id" : "13577d02-c612-111e-2e53-8065968db485",
+  "name" : "projects",
+  "label" : "projects",
+  "required" : false,
+  "locked" : false,
+  "occurrence" : {
+    "min" : null,
+    "max" : null,
+    "sorting_label_field" : "",
+    "default" : null
+  },
+  "children" : [ {
+    "id" : "f7be7fcc-8bc0-4645-5a97-701a01331878",
+    "name" : "project_description",
+    "label" : "project_description",
+    "required" : true,
+    "locked" : false,
+    "type" : "richtext",
+    "display_width" : null,
+    "default" : "<span>A comprehensive financial analytics dashboard built with React and Recharts, offering real-time data visualization</span>"
+  }, {
+    "id" : "754e8822-b495-8fc9-8239-f125caf1a1e0",
+    "name" : "project_title",
+    "label" : "project_title",
+    "required" : true,
+    "locked" : false,
+    "allow_new_line" : false,
+    "type" : "text",
+    "display_width" : null,
+    "default" : "FinMetric Financial Dashboard"
+  }, {
+    "id" : "3df83925-7a22-b122-7769-e0ac23082f75",
+    "name" : "project_image",
+    "label" : "project_image",
+    "required" : false,
+    "locked" : false,
+    "responsive" : true,
+    "resizable" : true,
+    "show_loading" : false,
+    "type" : "image",
+    "display_width" : null,
+    "default" : {
+      "size_type" : "auto",
+      "src" : "https://147408807.fs1.hubspotusercontent-eu1.net/hubfs/147408807/FinMetric%20Financial%20Dashboard-1.png",
+      "alt" : "FinMetric Financial Dashboard-1",
+      "loading" : "lazy",
+      "width" : 1770,
+      "height" : 1014,
+      "max_width" : 1770,
+      "max_height" : 1014
+    }
+  } ],
+  "tab" : "CONTENT",
+  "expanded" : false,
+  "group_occurrence_meta" : null,
+  "type" : "group",
+  "display_width" : null,
+  "default" : [ ]
+}, {
+  "id" : "05094fa5-5440-5322-37bd-fc89875c4b6c",
+  "name" : "section_subtitle",
+  "label" : "  section_subtitle",
+  "required" : false,
+  "locked" : false,
+  "allow_new_line" : false,
+  "type" : "text",
+  "display_width" : null,
+  "default" : "Recent work and portfolio highlights"
+} ]
